@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Torn Racing — A-Class Upgrade Guide</title>
+  <meta name="description" content="Interactive A-Class racing guide for Torn: best car per track, upgrade builds, and garage tracking via the Torn API.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <header class="topbar">
+    <a href="#/tracks" class="brand" id="brand-link">
+      <span class="brand-flag">🏁</span>
+      <span><strong>Torn Racing</strong><small>A-Class Guide</small></span>
+    </a>
+    <nav class="nav" id="main-nav">
+      <a href="#/tracks" data-route="tracks" id="nav-tracks">Tracks</a>
+      <a href="#/builds" data-route="builds" id="nav-builds">Builds</a>
+      <a href="#/upgrades" data-route="upgrades" id="nav-upgrades">Upgrades</a>
+      <a href="#/garage" data-route="garage" id="nav-garage">Garage <span class="dot" id="garage-dot"></span></a>
+      <a href="#/legend" data-route="legend" id="nav-legend">Legend</a>
+    </nav>
+    <div class="search-wrap">
+      <input type="search" id="global-search" placeholder="Search tracks, cars, upgrades…  ( / )" autocomplete="off">
+      <div class="search-results" id="search-results" hidden></div>
+    </div>
+  </header>
+
+  <main id="app" class="container"></main>
+
+  <footer class="footer">
+    Data from <em>Torn Racing — A Class Upgrade Guide.xlsx</em>. Re-run <code>python extract.py</code> after editing the sheet.
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
